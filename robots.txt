@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://williamsaimoveis.github.io/catalogo/sitemap.xml
